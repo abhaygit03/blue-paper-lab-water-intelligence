@@ -1,0 +1,78 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: light;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  min-height: 100vh;
+  margin: 0;
+  background:
+    linear-gradient(180deg, #f8fbfc 0%, #eef6f7 44%, #f7fafc 100%);
+  color: #0f172a;
+}
+
+button,
+input,
+select {
+  font: inherit;
+}
+
+textarea {
+  font: inherit;
+}
+
+.water-pulse {
+  animation: water-pulse 1.8s ease-in-out infinite;
+}
+
+.water-scan {
+  animation: water-scan 4.2s linear infinite;
+  background: linear-gradient(90deg, transparent, rgba(37, 99, 235, 0.22), transparent);
+  height: 140%;
+  left: -40%;
+  position: absolute;
+  top: -20%;
+  transform: rotate(12deg);
+  width: 28%;
+}
+
+@keyframes water-pulse {
+  0%,
+  100% {
+    opacity: 0.55;
+    transform: scale(0.92);
+  }
+
+  50% {
+    opacity: 1;
+    transform: scale(1.08);
+  }
+}
+
+@keyframes water-scan {
+  from {
+    left: -40%;
+  }
+
+  to {
+    left: 112%;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .water-pulse,
+  .water-scan {
+    animation: none;
+  }
+}

@@ -1,0 +1,118 @@
+[
+  {
+    "id": "WID-20260602-001",
+    "sampledAt": "2026-06-02T09:18:00.000Z",
+    "latitude": 28.6139,
+    "longitude": 77.209,
+    "state": "Delhi",
+    "district": "New Delhi",
+    "city": "New Delhi",
+    "locality": "Lodhi Colony",
+    "pincode": "110003",
+    "source": "Municipal Supply",
+    "parameters": {
+      "ph": 7.2,
+      "tds": 410,
+      "turbidity": 0.9,
+      "hardness": 170,
+      "iron": 0.16,
+      "fluoride": 0.7,
+      "nitrate": 19,
+      "chloride": 145,
+      "dissolvedOxygen": 6.1,
+      "temperature": 25.4
+    },
+    "notes": "Clear sample from morning distribution cycle.",
+    "media": {
+      "waterSourcePhoto": "Municipal inlet",
+      "testDevicePhoto": "Portable meter"
+    }
+  },
+  {
+    "id": "WID-20260602-002",
+    "sampledAt": "2026-06-02T10:42:00.000Z",
+    "latitude": 19.076,
+    "longitude": 72.8777,
+    "state": "Maharashtra",
+    "district": "Mumbai Suburban",
+    "city": "Mumbai",
+    "locality": "Kurla",
+    "pincode": "400070",
+    "source": "Borewell",
+    "parameters": {
+      "ph": 8.7,
+      "tds": 930,
+      "turbidity": 4.8,
+      "hardness": 420,
+      "iron": 0.74,
+      "fluoride": 1.4,
+      "nitrate": 51,
+      "chloride": 320,
+      "dissolvedOxygen": 4.4,
+      "temperature": 29.1
+    },
+    "notes": "Slight metallic taste reported by residents.",
+    "media": {
+      "waterSourcePhoto": "Borewell pump",
+      "testDevicePhoto": "TDS and pH meter"
+    }
+  },
+  {
+    "id": "WID-20260602-003",
+    "sampledAt": "2026-06-02T12:05:00.000Z",
+    "latitude": 13.0827,
+    "longitude": 80.2707,
+    "state": "Tamil Nadu",
+    "district": "Chennai",
+    "city": "Chennai",
+    "locality": "Tondiarpet",
+    "pincode": "600081",
+    "source": "Surface Water",
+    "parameters": {
+      "ph": 6.1,
+      "tds": 1380,
+      "turbidity": 8.2,
+      "hardness": 510,
+      "iron": 1.05,
+      "fluoride": 0.4,
+      "nitrate": 72,
+      "chloride": 580,
+      "dissolvedOxygen": 3.2,
+      "temperature": 31.6
+    },
+    "notes": "High turbidity after rainfall runoff.",
+    "media": {
+      "waterSourcePhoto": "Canal intake",
+      "testDevicePhoto": "Field test kit"
+    }
+  },
+  {
+    "id": "WID-20260602-004",
+    "sampledAt": "2026-06-02T13:26:00.000Z",
+    "latitude": 22.5726,
+    "longitude": 88.3639,
+    "state": "West Bengal",
+    "district": "Kolkata",
+    "city": "Kolkata",
+    "locality": "Salt Lake",
+    "pincode": "700091",
+    "source": "RO Water",
+    "parameters": {
+      "ph": 7,
+      "tds": 95,
+      "turbidity": 0.3,
+      "hardness": 55,
+      "iron": 0.04,
+      "fluoride": 0.3,
+      "nitrate": 8,
+      "chloride": 40,
+      "dissolvedOxygen": 5.5,
+      "temperature": 24.8
+    },
+    "notes": "Post-treatment sample from community RO kiosk.",
+    "media": {
+      "waterSourcePhoto": "RO kiosk",
+      "testDevicePhoto": "Digital meter"
+    }
+  }
+]
